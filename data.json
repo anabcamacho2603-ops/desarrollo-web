@@ -1,0 +1,8 @@
+[
+    {"id":1, "title":"Robot reciclador", "desc":"Robot seguidor de lineas con sensor para encontrar plástico"},
+    {"id":2, "title":"App educativa", "desc":"Juego web para aprender algoritmos básicos"},
+    {"id":3, "title":"Sensor IoT", "desc":"Monitoreo de temperatura y envío de la nube"},
+    {"id":4, "title":"Portal de recurso", "desc":"Sitio con materiales didacticos para docente"},
+    {"id":5, "title":"Simulador Física", "desc":"Simulador interactivo de movimientos rectilíneos"},
+    {"id":6, "title":"Visualizador 3D", "desc":"Galeria de modelos 3D para proyectos STEAM"}
+]
